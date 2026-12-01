@@ -2,28 +2,28 @@
 class Plisp < Formula
   desc "Clojure for a pocket calculator: REPL, scripts and the simulator"
   homepage "https://playplisp.com"
-  version "0.1.1"
+  version "0.1.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/playplisp/plisp/releases/download/v0.1.1/plisp-macos-arm64.tar.gz"
-      sha256 "e12736a478f24f2cb2d8de4fa14d683b7a69399576c773fa61d97dbf5a39588f"
+      url "https://github.com/playplisp/plisp/releases/download/v0.1.2/plisp-macos-arm64.tar.gz"
+      sha256 "704e501630c48c94ba3d92dd09ae6c170dc8db07e047ea7ad292a371e85f2a16"
     end
     on_intel do
-      url "https://github.com/playplisp/plisp/releases/download/v0.1.1/plisp-macos-x64.tar.gz"
-      sha256 "7a6939e3edbab1b1ed203ab6cfc9e97bba1e8f5801339e754b7dbe7a22468ace"
+      url "https://github.com/playplisp/plisp/releases/download/v0.1.2/plisp-macos-x64.tar.gz"
+      sha256 "62afcdc6d1973cbe4cfb1ed09f6cfff4fd45b6032ed7389cefd4619556050527"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/playplisp/plisp/releases/download/v0.1.1/plisp-linux-arm64.tar.gz"
-      sha256 "c436b77365ad63fe6f474acd29807f25b27f7a3a30539141bf30612629005611"
+      url "https://github.com/playplisp/plisp/releases/download/v0.1.2/plisp-linux-arm64.tar.gz"
+      sha256 "85180fe64169f9dffb7d8aeff35e503d4aa9d99ba38be287eec4672351fd605f"
     end
     on_intel do
-      url "https://github.com/playplisp/plisp/releases/download/v0.1.1/plisp-linux-x64.tar.gz"
-      sha256 "33b08af1f0bd638e3c5e3b0fd9e8f552af646df07d790522853358a55910ff0b"
+      url "https://github.com/playplisp/plisp/releases/download/v0.1.2/plisp-linux-x64.tar.gz"
+      sha256 "4647ce89e7b9b01e2400218ee3b1519c74cc4738fda94bc9145cfe9f9e7c45b3"
     end
   end
 
